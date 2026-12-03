@@ -199,17 +199,13 @@
 <script src="/assets/js/ancestors_chart.js"></script>
 
 <div class="fc-page">
-  <div class="fc-head">
-    <div>
-      <h2 id="fc-title">Ancestors View</h2>
-      <p class="fc-sub" id="fc-sub">Loading the tree…</p>
-    </div>
-    <a class="fc-switch link" id="fc-other" data-base="/traditional" href="/traditional">Their descendants (Traditional Tree View)</a>
-    <div class="fc-find">
-      <input id="fc-q" placeholder="Find someone in the tree…" autocomplete="off" spellcheck="false">
-      <ul id="fc-list" hidden></ul>
-    </div>
+  <p class="fc-intro" id="fc-title">Loading the tree…</p>
+  <div class="fc-find">
+    <input id="fc-q" placeholder="Find someone in the tree, e.g. Anandappa" autocomplete="off" spellcheck="false">
+    <ul id="fc-list" hidden></ul>
   </div>
+
+  <div class="fc-top"><span class="muted" id="fc-sub"></span><a class="fc-switch" id="fc-other" data-base="/traditional" href="/traditional">See their descendants (Traditional Tree View) →</a></div>
 
   <div class="fc-view" id="fc-view">
     <div class="fc-canvas" id="fc-canvas"></div>

@@ -199,18 +199,13 @@
 <script src="/assets/js/traditional_tree.js"></script>
 
 <div class="fc-page">
-  <div class="fc-head">
-    <div>
-      <h2 id="fc-title">Traditional Tree View</h2>
-    </div>
-    <a class="fc-switch link" id="fc-other" data-base="/ancestors" href="/ancestors">Their ancestors (Ancestors View)</a>
-    <div class="fc-find">
-      <input id="fc-q" placeholder="Find someone in the tree…" autocomplete="off" spellcheck="false">
-      <ul id="fc-list" hidden></ul>
-    </div>
+  <p class="fc-intro" id="fc-title">Loading the tree…</p>
+  <div class="fc-find">
+    <input id="fc-q" placeholder="Find someone in the tree, e.g. Anandappa" autocomplete="off" spellcheck="false">
+    <ul id="fc-list" hidden></ul>
   </div>
 
-  <div class="fc-top" id="fc-top"><span class="muted">Loading the tree…</span></div>
+  <div class="fc-top"><span id="fc-top"></span><a class="fc-switch" id="fc-other" data-base="/ancestors" href="/ancestors">See their ancestors (Ancestors View) →</a></div>
 
   <div class="fc-view" id="fc-view">
     <div class="fc-canvas" id="fc-canvas"></div>
