@@ -1000,6 +1000,9 @@
 <loc>https://colombochetty.com//account</loc>
 </url>
 <url>
+<loc>https://colombochetty.com//ancestors</loc>
+</url>
+<url>
 <loc>https://colombochetty.com//calendar</loc>
 </url>
 <url>
@@ -1039,6 +1042,9 @@
 <loc>https://colombochetty.com//records</loc>
 </url>
 <url>
+<loc>https://colombochetty.com//traditional</loc>
+</url>
+<url>
 <loc>https://colombochetty.com//trees</loc>
 </url>
 <url>
@@ -1049,14 +1055,14 @@
 </url>
 <url>
 <loc>https://colombochetty.com//assets/pdf/dominic_philiip_anandappa.pdf</loc>
-<lastmod>2026-11-06T09:03:28-06:00</lastmod>
+<lastmod>2026-12-02T22:42:19-06:00</lastmod>
 </url>
 <url>
 <loc>https://colombochetty.com//assets/pdf/helena_perera.pdf</loc>
-<lastmod>2026-11-06T09:03:28-06:00</lastmod>
+<lastmod>2026-12-02T22:42:19-06:00</lastmod>
 </url>
 <url>
 <loc>https://colombochetty.com//assets/pdf/peter_benedict_anandappa.pdf</loc>
-<lastmod>2026-11-06T09:03:28-06:00</lastmod>
+<lastmod>2026-12-02T22:42:19-06:00</lastmod>
 </url>
 </urlset>
